@@ -1,5 +1,4 @@
 package org.example;
-//import static org.example.StudentManager.*;
 
 
 public class Student {
