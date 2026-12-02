@@ -1,10 +1,23 @@
 package org.example;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 
+@Getter
+@Setter
+@NoArgsConstructor
+@Entity
 public class Student {
+
     private String name;
+    @Id
     private int rollNo;
     private double marks;
+
+
 
     //constructor
     public Student(String name, int rollNo, double marks){
@@ -14,31 +27,7 @@ public class Student {
     }
 
 
-    //setters and getters
 
-    public String getName() {
-        return name;
-    }
-    public void setName(String name) {
-        this.name = name;
-    }
 
-    public int getRollNo() {
-        return rollNo;
-    }
-    public void setRollNo(int rollNo) {
-        this.rollNo = rollNo;
-    }
 
-    public double getMarks() {
-        return marks;
-    }
-    public void setMarks(double marks) {
-        this.marks = marks;
-    }
-
-    @Override
-    public String toString(){
-        return "Name: " + getName() + ", RollNo: " + getRollNo() +  ", Marks: " + getMarks() ;
-    }
 }

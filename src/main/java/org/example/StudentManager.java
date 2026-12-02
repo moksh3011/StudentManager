@@ -20,8 +20,6 @@ public class StudentManager {
 
 
     public void viewStudentRecords(){
-
-
         record.readfromFile();
 
     }
